@@ -29,3 +29,18 @@ npm run build
 ```
 
 Project photography comes from the supplied Sun Enterprises portfolio and the company's Google Business gallery. No synthetic project imagery is used.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| `app/page.tsx` | Company content, project filters, gallery dialogs, and page sections |
+| `app/globals.css` | Site styles and responsive layout |
+| `components/` | Hero, logo, navigation, and timeline components |
+| `public/projects/` | Project photography |
+
+## Customize and deploy
+
+Use Node.js 22 LTS and npm. Update the project data, timeline, company copy, and contact links in `app/page.tsx`; keep image paths aligned with assets in `public/projects/`.
+
+Deploy as a Next.js application from the repository root. For a Node host, run `npm run build` followed by `npm start`. The company presentation does not require a database or application API keys.
